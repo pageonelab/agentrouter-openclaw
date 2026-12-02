@@ -1,0 +1,28 @@
+{
+  "id": "agentrouter",
+  "name": "AgentRouter",
+  "version": "0.1.0",
+  "description": "Give OpenClaw access to thousands of API tools through AgentRouter. Research companies, find leads, compare competitors, and analyze short-form videos.",
+  "categories": [
+    "integrations"
+  ],
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "skills": [
+    "./skills"
+  ],
+  "mcpServers": {
+    "agentrouter": {
+      "url": "https://mcp.agentrouter.to/",
+      "auth": "oauth",
+      "oauth": {
+        "scope": "read invoke"
+      },
+      "description": "Sign in with your AgentRouter account to discover tools, check prices, and run them against your existing wallet balance.",
+      "transport": "streamable-http"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agentrouter": {
+      "url": "https://mcp.agentrouter.to/",
+      "auth": "oauth",
+      "oauth": {
+        "scope": "read invoke"
+      },
+      "description": "Sign in with your AgentRouter account to discover tools, check prices, and run them against your existing wallet balance.",
+      "type": "http"
+    }
+  }
+}

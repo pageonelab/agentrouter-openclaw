@@ -1,0 +1,16 @@
+{
+  "name": "@pageonelab/agentrouter",
+  "version": "0.1.0",
+  "description": "Give OpenClaw access to thousands of API tools through AgentRouter. Research companies, find leads, compare competitors, and analyze short-form videos.",
+  "license": "MIT",
+  "author": "PageOneLab",
+  "homepage": "https://www.agentrouter.to",
+  "repository": "github:PageOneLab/agentrouter-openclaw",
+  "files": [
+    ".claude-plugin/",
+    ".mcp.json",
+    "assets/",
+    "openclaw.plugin.json",
+    "skills/"
+  ]
+}
